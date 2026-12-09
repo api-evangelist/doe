@@ -119,15 +119,17 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Doe Agentic Access](https://apis.io/agentic-access/doe/doe-agentic-access/)
+- [Department of Energy Agentic Access](https://apis.io/agentic-access/doe/doe-agentic-access/)
 
-#### JSON Schema (18)
+#### JSON Schema (20)
 
 The data models the API reads and writes.
 
 - [DataParams](https://apis.io/schemas/doe/dataparams/)
 - [DataResponse](https://apis.io/schemas/doe/dataresponse/)
 - [DataResponseContainer](https://apis.io/schemas/doe/dataresponsecontainer/)
+- [DataResponse](https://apis.io/schemas/doe/doe-data-response/)
+- [RouteResponse](https://apis.io/schemas/doe/doe-route-response/)
 - [Facet](https://apis.io/schemas/doe/facet/)
 - [FacetDetails](https://apis.io/schemas/doe/facetdetails/)
 - [FacetDetailsContainer](https://apis.io/schemas/doe/facetdetailscontainer/)
@@ -179,36 +181,67 @@ Postman and Open Collection request collections.
 - [EIA APIv2 AEO STEO API](https://apis.io/collections/doe/open-doe-steo-api/)
 - [EIA APIv2 AEO TOTAL API](https://apis.io/collections/doe/open-doe-total-api/)
 
-#### Governance rules (1)
+#### Overlays (25)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Department of Energy Aeo Api Phrasing Overlay](https://apis.io/overlays/doe/doe-aeo-api-phrasing-overlay/)
+- [Department of Energy Co2 Emissions Api Phrasing Overlay](https://apis.io/overlays/doe/doe-co2-emissions-api-phrasing-overlay/)
+- [Department of Energy Coal Api Phrasing Overlay](https://apis.io/overlays/doe/doe-coal-api-phrasing-overlay/)
+- [Department of Energy Crud Imports Api Phrasing Overlay](https://apis.io/overlays/doe/doe-crud-imports-api-phrasing-overlay/)
+- [Department of Energy Dbf Api Phrasing Overlay](https://apis.io/overlays/doe/doe-dbf-api-phrasing-overlay/)
+- [Department of Energy Eia Open Data Api V2 Api Phrasing Overlay](https://apis.io/overlays/doe/doe-eia-open-data-api-v2-api-phrasing-overlay/)
+- [Department of Energy Elec Api Phrasing Overlay](https://apis.io/overlays/doe/doe-elec-api-phrasing-overlay/)
+- [Department of Energy Electricity Api Phrasing Overlay](https://apis.io/overlays/doe/doe-electricity-api-phrasing-overlay/)
+- [Department of Energy Emiss Api Phrasing Overlay](https://apis.io/overlays/doe/doe-emiss-api-phrasing-overlay/)
+- [Department of Energy Ieo Api Phrasing Overlay](https://apis.io/overlays/doe/doe-ieo-api-phrasing-overlay/)
+- [Department of Energy International Api Phrasing Overlay](https://apis.io/overlays/doe/doe-international-api-phrasing-overlay/)
+- [Department of Energy Intl Api Phrasing Overlay](https://apis.io/overlays/doe/doe-intl-api-phrasing-overlay/)
+- [Department of Energy Natural Gas Api Phrasing Overlay](https://apis.io/overlays/doe/doe-natural-gas-api-phrasing-overlay/)
+- [Department of Energy Ng Api Phrasing Overlay](https://apis.io/overlays/doe/doe-ng-api-phrasing-overlay/)
+- [Department of Energy Nuc Status Api Phrasing Overlay](https://apis.io/overlays/doe/doe-nuc-status-api-phrasing-overlay/)
+- [Department of Energy Nuclear Outages Api Phrasing Overlay](https://apis.io/overlays/doe/doe-nuclear-outages-api-phrasing-overlay/)
+- [Department of Energy Petroleum Api Phrasing Overlay](https://apis.io/overlays/doe/doe-petroleum-api-phrasing-overlay/)
+- [Department of Energy Root Api Phrasing Overlay](https://apis.io/overlays/doe/doe-root-api-phrasing-overlay/)
+- [Department of Energy Rto Api Phrasing Overlay](https://apis.io/overlays/doe/doe-rto-api-phrasing-overlay/)
+- [Department of Energy Seds Api Phrasing Overlay](https://apis.io/overlays/doe/doe-seds-api-phrasing-overlay/)
+- [Department of Energy Sep Api Phrasing Overlay](https://apis.io/overlays/doe/doe-sep-api-phrasing-overlay/)
+- [Department of Energy Seriesid Api Phrasing Overlay](https://apis.io/overlays/doe/doe-seriesid-api-phrasing-overlay/)
+- [Department of Energy Steo Api Phrasing Overlay](https://apis.io/overlays/doe/doe-steo-api-phrasing-overlay/)
+- [Department of Energy Total Api Phrasing Overlay](https://apis.io/overlays/doe/doe-total-api-phrasing-overlay/)
+- [Department of Energy Total Energy Api Phrasing Overlay](https://apis.io/overlays/doe/doe-total-energy-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Department of Energy — jsonschema rules](https://apis.io/rules/doe/doe-jsonschema-spectral-rules/)
+- [Department of Energy API Rules](https://apis.io/rules/doe/doe-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Doe Authentication](https://apis.io/security/doe/doe-authentication/)
-- [Doe Domain Security](https://apis.io/security/doe/doe-domain-security/)
+- [Department of Energy Authentication](https://apis.io/security/doe/doe-authentication/)
+- [Department of Energy Domain Security](https://apis.io/security/doe/doe-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Doe Plans Pricing](https://apis.io/plans/doe/doe-plans-pricing/)
+- [Department of Energy Plans Pricing](https://apis.io/plans/doe/doe-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Doe Rate Limits](https://apis.io/rate-limits/doe/doe-rate-limits/)
+- [Department of Energy Rate Limits](https://apis.io/rate-limits/doe/doe-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Doe Finops](https://apis.io/finops/doe/doe-finops/)
+- [Department of Energy Finops](https://apis.io/finops/doe/doe-finops/)
 
 ## Where to find this API
 
@@ -218,22 +251,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://www.eia.gov/opendata/documentation.php)
 - [Pricing](https://developer.nlr.gov/docs/rate-limits/)
 - [Blog](https://www.energy.gov/articles)
+- [Privacy policy](https://www.energy.gov/about-us/web-policies/privacy)
 - [Status](https://www.eia.gov/opendata/)
 
 ## API Evangelist rating
 
-**Kin Score 38.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 39.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 52.2 |
+| Contract quality | 60.2 |
 | Contract governance | 9.8 |
-| Operational transparency | 21.1 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 42.1 |
+| Access clarity | 42.6 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 18.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -256,8 +290,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 17.2** — Energy & Utilities
+**Regulatory alignment 12.3** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/doe/](https://apis.io/providers/doe/).
 
